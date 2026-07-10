@@ -1,0 +1,11 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Generated animation output (regenerable from the source sketch)
+*_animated.mp4
+*_animated.avi
+
+# Superseded assets
+cheech_old.png
